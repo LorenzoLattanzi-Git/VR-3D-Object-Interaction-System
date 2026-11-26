@@ -3,7 +3,7 @@
 **Author:** Lorenzo Lattanzi  
 **Developed at:** Scuola Normale Superiore, SMART Lab (internship)
 
-A Unity VR application for Oculus Quest 2 that lets the user load a local 3D model (.obj) at runtime, then grab and rotate it with virtual hands.
+A prototype Unity VR application for Oculus Quest 2 that lets the user load a local 3D model (.obj) at runtime, then grab and rotate it with virtual hands.
 
 ## Tools
 
